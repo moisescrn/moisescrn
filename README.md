@@ -13,7 +13,7 @@ software engineering.
 ## About Me
 
 - BSc in Physics and Mathematics
-- Academic background in General Relativity, Cosmology, and Differential Geometry
+- Academic background in General Relativity, Cosmology, Differential Geometry, Numerical Mathematics and Data Science
 - Programming in Python, Bash, C, and C++
 - Learning Linux and system tools
 - Interested in scientific computing,  machine learning, and software development
@@ -47,11 +47,11 @@ software engineering.
 Python tool that is able to transcribe text into Tolkien's elvish script. It supports several writing systems and languages, and allows to choose font, styling, ... 
 
 <u>Tools used:</u>
-- Python: manly string manipulation and of dictionaries
+- Python: manly manipulation of strings and dictionaries
 
 - LaTeX
 
-  Since the nature of elvish script does not allow to transcribe letter by letter, a first step is done, which takes a word and manipulates it so that such a transcription per position is possible and the algorithm is kept as simple as possible
+  Since the nature of elvish script does not allow to transcribe letter by letter, a first step is done, which takes a word and adds or removes characters, so that such a transcription per position is possible and the algorithm is kept as simple as possible
 
 ### cumec
 

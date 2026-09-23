@@ -6,7 +6,7 @@ Physics & Mathematics graduate in the University of Vienna interested in softwar
 scientific computing, and open-source projects.
 
 Currently improving my Python and programming skills, learning Linux, and exploring about
-software engineering.
+software engineering and AI tools.
 
 
 
@@ -32,6 +32,7 @@ software engineering.
 
 - GitHub
 - Linux
+- OpenCode
 
 **Scientific Computing**
 
@@ -64,7 +65,7 @@ Customisable metronome written in C, that has the peculiarity that one can choos
 
 ### Machine Learning in Computational Physics
 
-This is not an own project. In my physic's degree I attended a lecture on machine learning and I have uploaded the material together with my solutions and professor's, as well. The course goes from most basic concepts, like regression and clustering, to more advanced, as neural networks and generative models.
+This is not an own project. In my physic's degree I attended a lecture on machine learning and I have uploaded the material together with my solutions and professor's. The course goes from most basic concepts, like regression and clustering, to more advanced, as neural networks and generative models.
 
 
 
@@ -72,4 +73,5 @@ This is not an own project. In my physic's degree I attended a lecture on machin
 
 - Linux system
 - Modern C++
+- AI programming tools
 - Testing and documentation
